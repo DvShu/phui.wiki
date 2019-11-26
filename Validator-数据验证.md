@@ -70,3 +70,14 @@ validator.validateKey('name', 'name', function (err) {
   * fn: `function(errs)` 验证完成后的回调，该回调函数接收一个错误列表的参数，如果验证成功，则 `errs` 错误列表为 `null`；如果验证失败，则 errs 就是失败的错误。
 * validator.validateKey(key, value, fun): 验证单一字段的值
   * key: 待验证的字段 `key`，必须与配置的 `rules` 中的 `key` 保持一致。
+
+验证器会在验证到任何一个错误的时候，就结束验证
+
+### 默认的规则列表
+以下说明的规则列表，已经默认集成进去了。不再需要进行额外的配置。  
+
+规则 | 说明 | 错误信息 
+-|-|- 
+required | 验证必填项, 非空 | - |
+tel | 验证手机号, 11位数字 | 请输入手机号 |
+same:key | 验证相等, 当前字段的值必须与 `:` 后对应的字段的值相等 | - |

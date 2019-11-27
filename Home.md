@@ -32,6 +32,15 @@ module.exports = {
   ]
 }
 ```
+### 按需引入
+```JavaScript
+import { DatePicker, DateTool, Message, Validator, Toast, ProgressBar, LoadMore } from 'phui'
+
+Vue.component('ph-date-picker', DatePicker)
+Vue.component('ph-load-more', LoadMore)
+Vue.prototype.$message = Message
+Vue.prototype.$toast = Toast
+```
 > 备注说明：
 > 1. 当前功能都只是平时需要的功能，没有做更多的扩展，后续需要会根据需求进行相应的扩展。
 > 2. 所有的代码都是没有经过 `babel` 编译的，需要在最终 `build` 的时候进行统一编译。

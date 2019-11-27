@@ -1,7 +1,11 @@
 这里只做了简单的格式化与解析，如果还需要更多的功能，推荐使用 [dayjs](https://github.com/iamkun/dayjs#readme)、[momentjs](https://momentjs.com/)
 ### 引入
 ```JavaScript
-import { DateTool } from 'phui' 
+// 配置了按需引入
+import { DateTool } from 'phui'
+
+// 未配置按需引入
+import DateTool from 'phui/lib/date-tool'
 ```
 ### 解析日期
 将给定的参数解析为日期格式(Date)
